@@ -2,34 +2,68 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-   <link rel="icon" href="/zova-mini.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="icon" href="/zova-mini.png" />
+
   <title>ZOVA</title>
-  <!-- Facebook Pixel Code -->
+
+  <!-- Facebook Multiple Pixel Code -->
   <script>
     !function(f,b,e,v,n,t,s) {
-      if(f.fbq) return; n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq) f._fbq=n; n.push=n; n.loaded=!0; n.queue=[];
-      t=b.createElement(e); t.async=!0; t.src=v;
-      s=b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t,s)
-    }(window, document,"script","https://connect.facebook.net/en_US/fbevents.js");
+      if(f.fbq) return;
+      n=f.fbq=function(){
+        n.callMethod ?
+        n.callMethod.apply(n,arguments) :
+        n.queue.push(arguments)
+      };
+      if(!f._fbq) f._fbq=n;
+      n.push=n;
+      n.loaded=!0;
+      n.version='2.0';
+      n.queue=[];
+      t=b.createElement(e);
+      t.async=!0;
+      t.src=v;
+      s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)
+    }(window, document,"script",
+      "https://connect.facebook.net/en_US/fbevents.js");
 
-    fbq('init', '29493144043651525'); // ใส่ Pixel ID ของคุณที่นี่
-    fbq('track', 'PageView'); 
-    
-    
+    // ตั้งค่า Pixel ID ทั้งหมด
+    fbq('init', '1169624842632687'); // Pixel 1
+    fbq('init', '1155779590407150');       // Pixel 2
+    fbq('init', 'PIXEL_ID_3');       // Pixel 3
+
+    // ส่ง PageView ไปยังทุก Pixel
+    fbq('track', 'PageView');
+
   </script>
-  <!-- End Facebook Pixel Code -->
+  <!-- End Facebook Multiple Pixel Code -->
+
 </head>
 <body>
+
   <div id="app"></div>
+
   <noscript>
-      <img height="1" width="1" style="display:none"
-        src="https://www.facebook.com/tr?id=29493144043651525&ev=PageView&noscript=1"/>
-        
-    </noscript>
+
+    <!-- Pixel 1 -->
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1169624842632687&ev=PageView&noscript=1"/>
+
+    <!-- Pixel 2 -->
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1155779590407150&ev=PageView&noscript=1"/>
+
+    <!-- Pixel 3 -->
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=PIXEL_ID_3&ev=PageView&noscript=1"/>
+
+  </noscript>
+
 </body>
 </html>
